@@ -150,6 +150,150 @@ body {
 .lesson-details textarea {
   min-height: 55px;
   resize: vertical;
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #101116 !important;
+  color: #FFFFFF;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  padding: 12px;
+}
+
+.widget {
+  width: 100%;
+  min-height: 100vh;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background: #101116;
+}
+
+.left {
+  width: 100%;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #444;
+}
+
+.right {
+  width: 100%;
+  border: none;
+  padding: 0;
+}
+
+.label {
+  color: #AAAAAA;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.subject {
+  margin-top: 12px;
+  font-size: 24px;
+  font-weight: bold;
+  overflow-wrap: anywhere;
+}
+
+.room {
+  margin-top: 8px;
+  color: #AAAAAA;
+  font-size: 15px;
+}
+
+.status {
+  margin-top: 14px;
+  font-size: 15px;
+  color: #FF6B60;
+  font-weight: bold;
+}
+
+.next {
+  margin-top: 16px;
+  color: #AAAAAA;
+  font-size: 14px;
+}
+
+.next strong {
+  display: block;
+  color: white;
+  margin-top: 6px;
+  font-size: 15px;
+}
+
+#clock {
+  margin-top: 14px;
+  font-size: 14px;
+  color: #AAAAAA;
+}
+
+.lesson-card {
+  padding: 13px 0;
+  border-bottom: 1px solid #333;
+}
+
+.lesson-heading {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 16px;
+  color: white;
+  overflow-wrap: anywhere;
+}
+
+.lesson-heading.current {
+  color: #FF6B60;
+  font-weight: bold;
+}
+
+.lesson-heading.past {
+  color: #888888;
+}
+
+.lesson-tools {
+  display: flex;
+  gap: 22px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+
+.lesson-tools summary {
+  font-size: 14px;
+  color: #CCCCCC;
+  cursor: pointer;
+  padding: 5px 0;
+}
+
+.lesson-details {
+  padding: 8px 0;
+}
+
+.lesson-details textarea,
+.lesson-details input {
+  display: block;
+  width: 100%;
+  margin-top: 9px;
+  padding: 11px;
+  border: 1px solid #555;
+  border-radius: 9px;
+  background: #202127;
+  color: white;
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+}
+
+.lesson-details textarea {
+  min-height: 85px;
+  resize: vertical;
 }
 
 .lesson-details input::placeholder,
@@ -159,7 +303,7 @@ body {
 
 .lesson-details input:focus,
 .lesson-details textarea:focus {
-  outline: 1px solid #FF3B30;
+  outline: 1px solid #FF6B60;
 }
 
 .test-date {
@@ -167,32 +311,13 @@ body {
 }
 
 .saved-label {
-  font-size: 9px;
+  font-size: 12px;
   color: #8E8E93;
-  margin-top: 5px;
+  margin-top: 7px;
 }
 
 .break-info {
   color: #FFB340;
-}
-
-@media(max-width:340px) {
-  .widget {
-    padding: 6px;
-    gap: 7px;
-  }
-
-  .subject {
-    font-size: 18px;
-  }
-
-  .right {
-    padding-left: 7px;
-  }
-
-  .lesson-heading {
-    font-size: 10px;
-  }
 }
 </style>
 </head>
